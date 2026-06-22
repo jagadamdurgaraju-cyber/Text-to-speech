@@ -1,0 +1,6 @@
+{
+  "name": "PDF to Audio Converter",
+  "description": "Convert PDF documents to speech in English and Telugu with advanced play, pause, pitch and speed settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
